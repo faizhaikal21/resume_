@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Your Name — Resume</title>
+  <style>
+    :root{--accent:#0b61ff;--muted:#6b7280;--bg:#f7f9fc;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#0f172a; line-height:1.45}
+    .container{max-width:900px;margin:32px auto;padding:28px}
+    .card{background:var(--card);border-radius:12px;padding:28px;box-shadow:0 6px 20px rgba(11,25,45,0.06)}
+    header{display:flex;align-items:center;gap:18px}
+    .avatar{width:92px;height:92px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#22c1c3);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px}
+    h1{margin:0;font-size:22px}
+    .sub{color:var(--muted);font-size:14px;margin-top:6px}
+    .contact{margin-left:auto;text-align:right;font-size:13px;color:var(--muted)}
+    .layout{display:grid;grid-template-columns:1fr 320px;gap:24px;margin-top:22px}
+    .section{margin-bottom:18px}
+    .section h2{margin:0 0 10px 0;font-size:16px;border-bottom:1px dashed #e6eefc;padding-bottom:8px}
+    .job{margin-bottom:12px}
+    .job h3{margin:0;font-size:15px}
+    .muted{color:var(--muted);font-size:13px}
+    ul{padding-left:18px;margin:8px 0}
+    .skill-list{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:#eef6ff;border-radius:999px;padding:6px 10px;font-size:13px}
+    .side .section{background:#fbfdff;padding:12px;border-radius:8px}
+    .print-hide{display:inline-block}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .layout{grid-template-columns:1fr}
+      .contact{text-align:left;margin-top:12px}
+      .print-hide{display:none}
+    }
+
+    /* Print-friendly */
+    @media print{
+      body{background:#fff}
+      .container{margin:0;padding:0}
+      .card{box-shadow:none;border-radius:0;padding:12px}
+      .print-hide{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="avatar">YN</div>
+        <div>
+          <h1>Your Name</h1>
+          <div class="sub">Product Manager • Data-driven • Open to opportunities</div>
+        </div>
+        <div class="contact print-hide">
+          <div><strong>Email:</strong> you@example.com</div>
+          <div><strong>Phone:</strong> +1 (555) 555-5555</div>
+          <div><strong>Location:</strong> City, Country</div>
+          <div style="margin-top:8px"><a href="#" style="color:var(--accent);text-decoration:none">github.com/yourhandle</a> · <a href="#" style="color:var(--accent);text-decoration:none">linkedin.com/in/yourhandle</a></div>
+        </div>
+      </header>
+
+      <div class="layout">
+        <main>
+          <section class="section">
+            <h2>Professional Summary</h2>
+            <p class="muted">Results-oriented professional with X years of experience in product development, cross-functional leadership, and data analysis. Proven track record delivering measurable outcomes by combining user research with clear roadmaps and metrics.</p>
+          </section>
+
+          <section class="section">
+            <h2>Experience</h2>
+
+            <div class="job">
+              <h3>Senior Product Manager — Amazing Company</h3>
+              <div class="muted">Jan 2022 — Present · City, Country</div>
+              <ul>
+                <li>Led a team of 6 product designers and engineers to launch feature X, increasing retention by 18% within 3 months.</li>
+                <li>Defined KPIs, prioritised roadmap using quantitative and qualitative inputs, and ran A/B experiments to validate hypotheses.</li>
+                <li>Collaborated with stakeholders to reduce churn through onboarding improvements, saving $450K annually.</li>
+              </ul>
+            </div>
+
+            <div class="job">
+              <h3>Product Manager — Another Co.</h3>
+              <div class="muted">Jun 2018 — Dec 2021 · City, Country</div>
+              <ul>
+                <li>Owned end-to-end delivery of mobile app features used by 200k+ monthly active users.</li>
+                <li>Introduced analytics dashboards and improved decision-making speed by 30%.</li>
+              </ul>
+            </div>
+
+          </section>
+
+          <section class="section">
+            <h2>Education</h2>
+            <div class="job">
+              <h3>B.Sc. in Computer Science — University Name</h3>
+              <div class="muted">2014 — 2018</div>
+              <p class="muted">Relevant coursework: Data Structures, Databases, Human‑Computer Interaction.</p>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2>Projects</h2>
+            <div class="job">
+              <h3>Project Title — Brief</h3>
+              <p class="muted">Short description of the project, your role, technologies used, and measurable outcomes (e.g., "reduced latency by 40%", "acquired 5k users").</p>
+            </div>
+          </section>
+
+        </main>
+
+        <aside class="side">
+          <section class="section">
+            <h2>Skills</h2>
+            <div class="skill-list">
+              <span class="skill">Product Strategy</span>
+              <span class="skill">Roadmapping</span>
+              <span class="skill">SQL</span>
+              <span class="skill">A/B Testing</span>
+              <span class="skill">Figma</span>
+              <span class="skill">Python</span>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2>Certifications</h2>
+            <ul>
+              <li class="muted">Certified Scrum Product Owner (CSPO) — 2021</li>
+              <li class="muted">Google Data Analytics — 2020</li>
+            </ul>
+          </section>
+
+          <section class="section">
+            <h2>Languages</h2>
+            <ul>
+              <li class="muted">English — Fluent</li>
+              <li class="muted">Bahasa Indonesia — Native</li>
+            </ul>
+          </section>
+
+          <section class="section">
+            <h2>Interests</h2>
+            <p class="muted">User research, hiking, open-source, mentoring.</p>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
